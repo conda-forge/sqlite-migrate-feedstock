@@ -37,6 +37,7 @@ tests:
 about:
   summary: A simple database migration system for SQLite, based on sqlite-utils
   license: Apache-2.0
+  license_file: LICENSE
   homepage: https://github.com/simonw/sqlite-migrate
 
 extra:
